@@ -1,0 +1,71 @@
+<?php
+session_start();
+
+// Database connection
+$conn = mysqli_connect("localhost", "root", "", "buspass");
+
+if (!$conn) {
+    die("Connection Failed: " . mysqli_connect_error());
+}
+
+// 🔐 Assume student login pachi enrollment session ma store thay che
+// Example: $_SESSION['enroll'] = "123456789012";
+
+$enroll = $_SESSION['enroll'];
+
+// Fetch only that student's data
+$query = "SELECT * FROM applications WHERE enroll='$enroll'";
+$result = mysqli_query($conn, $query);
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Panel</title>
+    <link rel="stylesheet" href="panel.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Panel</h1>
+    <button class="logout" onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+    <h2>My Applications</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>College</th>
+            <th>Branch</th>
+            <th>Route</th>
+            <th>Distance</th>
+            <th>Duration</th>
+            <th>Status</th>
+        </tr>
+        <?php while($row = mysqli_fetch_assoc($result)) { ?>
+        <tr>
+            <td><?php echo $row['fname']; ?></td>
+            <td><?php echo $row['college']; ?></td>
+            <td><?php echo $row['branch']; ?></td>
+            <td><?php echo $row['route']; ?></td>
+            <td><?php echo $row['distance']; ?></td>
+            <td><?php echo $row['duration']; ?></td>
+
+            <!-- Status color -->
+            <td class="<?php echo strtolower($row['status']); ?>">
+                <?php echo $row['status']; ?>
+            </td>
+        </tr>
+        <?php } ?>
+
+        <!-- Dynamic data will come here -->
+
+    </table>
+</div>
+
+<script src="panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Renew Pass</title>
+    <link rel="stylesheet" href="renew_pass.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Renew Pass</h2>
+
+    <form action="renew_pass.php" method="POST" enctype="multipart/form-data">
+
+        <label>Enrollment No:</label>
+        <input type="text" name="enroll" id="enroll" placeholder="Enter enrollment number" required><br/><br/>
+        <label>Pass ID:</label>
+        <input type="text" name="passid" id="passid" placeholder="Enter old pass id" required><br/><br/>
+        <label>Mobile No:</label>
+        <input type="text" name="mobile" id="mobile" maxlength="10" placeholder="Enter mobile number" required><br/><br/>
+        <label>Route (if change):</label>
+        <input type="text" name="route" id="route" placeholder="Enter route" required><br/><br/>
+        <label>Duration:</label>
+       <input type="text" name="duration" id="duration" placeholder="Enter pass duration" required><br/><br/>
+        <label>Upload Old Pass:</label>
+        <input type="file" name="oldpass" id="oldpass" placeholder="Upload your old pass" required>
+
+        <button type="submit">Submit Renewal</button>
+
+    </form>
+</div>
+
+</body>
+</html>

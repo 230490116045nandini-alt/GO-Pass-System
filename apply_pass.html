@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration </title>
+    <link rel="stylesheet" href="apply_pass.css">
+    <script src="apply_pass.js"></script>
+    <script href="C:\Users\praja\Downloads\bootstrap-5.0.2-dist.zip"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Apply For Pass</h2>
+
+    <form action="apply_pass.php" method="POST" onsubmit="return validateForm()" enctype="multipart/form-data">
+        <label>Full Name: </label>
+        <input type="text" name="fname" id="fname" placeholder="Enter Full Name" required><br/><br/>
+        <label>Gender: </label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+        <input type="radio" name="gender" value="Other">Other<br/><br/>
+        <label>Address: </label>
+        <textarea name="address" id="address" placeholder="Enter Address" required></textarea><br/><br/>
+        <label>PIN Code: </label>
+        <input type="text" name="pincode" id="pincode" placeholder="Enter PIN Code" required><br/><br/>
+        <label>Mobile No.: </label>
+        <input type="text" name="mobile" id="mobile" placeholder="Enter Mobile Number" maxlength="10" required><br/><br/>
+        <label>Email: </label>
+        <input type="email" name="email" id="email" placeholder="Enter email"><br/><br/>
+        <label>Collage Name: </label>
+       <select id="college" name="college">
+        <option>---Select Collage---</option>
+        <option>S.N.PATEL INSTITUTE OF TECHNOLOGY,SNPIT BARDOLI</option>
+        <option>R.N.G.PATEL INSTITUTE OF TECHNOLOGY,BARDOLI</option>
+        <option>UKA TARSADIA UNIVERSITY</option>
+        <option>P.R.B.ARTS and COMMERCE COLLAGE</option>
+        <option>VEER NARMAD SOUTH GUJARAT UNIVERSITY</option>
+        <option>P.P.SAVANI UNIVERSITY</option>
+        <option>MALIBA PHARMACY COLLAGE</option>
+        <option>THE PATIDAR GIN SCIENCE COLLAGE</option>
+       </select><br/><br/>
+        <label>Branch: </label>
+        <select id="branch" name="branch">
+            <option>---Select Branch---</option>
+            <option>B.E/B.tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>BSc</option>
+            <option>Pharm</option>
+            <option>B.Com</option>
+            <option>MBA</option>
+            <option>other</option>
+        </select><br/><br/>
+       
+        <label> Semester :</label>
+        <select id="sem" name="sem">
+            <option>---Select Semester---</option>
+            <option>1</option>
+             <option>2</option>
+              <option>3</option>
+               <option>4</option>
+                <option>5</option>
+                 <option>6</option>
+                  <option>7</option>
+                   <option>8</option>
+        </select><br/><br/>
+         <label>Enrollment No.: </label>
+        <input type="text" name="enroll" id="enroll" placeholder="Enter Enrollment Number" maxlength="12" required ><br/><br/>
+        <label>Route: </label>
+        <input type="text" name="route" id="route" placeholder="eg: Bardoli - Surat" required><br/><br/>
+        <label>Distance: </label>
+        <input type="text" name="distns" id="distns" placeholder="Diatance" required><br/><br/>
+        <label>Pass Duration: </label>
+        <input type="text" name="duration" id="duration" placeholder="Pass Duration" required><br/><br/>
+        <label>Upload Bonofied: </label>
+        <input type="file" name="bonofied" id="bonofied" placeholder="Upload your bonofied"><br/><br/>
+        <label>Passport Size Photo: </label>
+        <input type="file" name="photo" id="photo" aria-placeholder="Upload Passport Size Photo" accept=".pdf,.jpg,.png" required><br/><br/>
+        <label>Adhar Card No.: </label>
+        <input type="text" name="adharno" id="adharno" placeholder="Enter Adhar Card Number" required><br/><br/>
+        
+        <label>Ration Card No.: </label>
+        <input type="text" name="rationno" id="rationno" placeholder="Enter RationCard Number" required><br/>
+        <h4>Note:If you don't have Ration Card than upload Residence proof.</h4><br/>
+
+        <label>Residence Proof: </label>
+        <input type="file" name="reproof" id="reproof" accept=".jpg,.png,.pdf"><br/><br/>
+        <input type="checkbox" name="declaration" id="declaration">I declare that above information is correct.<br/><br/>
+
+        <div class="button-group">
+        <button type="submit">Submit</button>
+        <button type="button" onclick="window.location.href='go_hompage.html'">Cancel</button>
+        <button type="reset">Reset</button>
+        </div>
+        <p id="error"></p>
+
+    </form>
+</div>
+
+</body>
+</html>

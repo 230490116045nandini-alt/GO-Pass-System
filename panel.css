@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+   background: linear-gradient(to right, #0077b6, #48cae4);
+   width: 100%;
+   margin: 0;
+   padding: 0;
+   height: 100%;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   overflow-x: auto;
+   
+}
+
+/* Header */
+header {
+    
+    padding: 15px;
+    text-align: center;
+    position: relative;
+}
+
+/* Logout Button */
+.logout {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background: #ff6b6b;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Container */
+.container {
+    width: 95%;
+   margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+   
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: black;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background: #0077b6;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Buttons */
+.approve {
+    background: green;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.reject {
+    background: red;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Status Colors */
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.approved {
+    color: green;
+    font-weight: bold;
+}
+
+.rejected {
+    color: red;
+    font-weight: bold;
+}

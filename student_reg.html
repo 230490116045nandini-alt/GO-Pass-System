@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration </title>
+    <link rel="stylesheet" href="student_reg.css">
+    <script src="student_reg.js"></script>
+    <script href="http://cdn.jddelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.js" rel="stylesheet"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form action="student_reg.php" method="POST" onsubmit="return validateForm()">
+        <label>First Name: </label>
+        <input type="text" name="fname" id="fname" placeholder="First Name"><br/><br/>
+          <label>Middle Name: </label>
+        <input type="text" name="mname" id="mname" placeholder="Middle Name"><br/><br/>
+          <label>Last Name: </label>
+        <input type="text" name="lname" id="lname" placeholder="Last Name"><br/><br/>
+        <label>Gender: </label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+        <input type="radio" name="gender" value="Other">Other<br/><br/>
+        <label>Date Of Birth: </label>
+        <input type="date" name="dob" id="dob" placeholder="Date of Birth"><br/><br/>
+          <label>Enrollment No.: </label>
+        <input type="text" name="enroll" id="enroll" placeholder="Enrollment Number" maxlength="12"><br/><br/>
+          <label>Current year: </label>
+        <input type="text" name="year" id="year" placeholder="Year" maxlength="4"><br/><br/>
+          <label>Email: </label>
+        <input type="email" name="email" id="email" placeholder="Email"><br/><br/>
+        <label>Create Password: </label>
+        <input type="password" name="password" id="Password" placeholder="Create your password"><br/><br/>
+        <label>Confirm Password: </label>
+         <input type="password" name="cpassword" id="cPassword" placeholder="Enter confirm password"><br/><br/>
+           <label>Mobile No.: </label>
+        <input type="text" name="mobile" id="mobile" placeholder="Mobile Number" maxlength="10"><br/><br/>
+          <label>College Name: </label>
+        <input type="text" name="college" id="college" placeholder="College Name"><br/><br/>
+          <label>Department Name: </label>
+        <input type="text" name="department" id="department" placeholder="Department"><br/><br/>
+        <div class="button-group">
+        <button type="submit" value="Register">Register</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="window.location.href='go_hompage.html'">Cancel</button>
+        </div>
+        <p id="error"></p>
+
+    </form>
+</div>
+
+</body>
+</html>
